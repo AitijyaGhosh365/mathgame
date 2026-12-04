@@ -1,0 +1,112 @@
+/* -----------------------
+   Global Resets (local)
+------------------------ */
+.home {
+  width: 100%;
+  height: 100%;
+}
+
+.hero {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: space-evenly;
+  gap: 150px;
+  align-items: center;
+}
+
+/* -----------------------
+   LEFT SIDE
+------------------------ */
+.left {
+  max-width: 50%;
+  display: flex;
+  flex-direction: column;
+  /* margin: 0 130px; */
+}
+
+.title {
+  font-size: 84px;
+  font-weight: 600;
+  line-height: 1;
+  margin: 0 0 6px 0;
+}
+
+.greek {
+  font-size: 32px;
+  opacity: 0.65;
+  margin: 0 0 20px 0;
+}
+
+.definition {
+  font-size: 25px;
+  line-height: 1.6;
+  max-width: 420px;
+  opacity: 0.9;
+  margin: 0;
+}
+
+/* -----------------------
+   RIGHT SIDE
+------------------------ */
+.right {
+  max-width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.aristotle {
+  width: 360px;
+  padding: 40px 0;
+  opacity: 0.95;
+  animation: float 4s ease-in-out infinite;
+}
+
+/* Floating animation */
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* -----------------------
+   QUOTE
+------------------------ */
+.quote-stater {
+  text-align: center;
+}
+
+.quote {
+  font-size: 32px;
+  font-style: italic;
+  opacity: 0.85;
+  margin: 0 0 6px 0;
+}
+
+.stater {
+  font-size: 24px;
+  opacity: 0.7;
+}
+
+/* -----------------------
+   FADE IN
+------------------------ */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

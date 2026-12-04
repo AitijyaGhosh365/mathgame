@@ -1,0 +1,133 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* margin-top: 35px; */
+  /* gap: 16px; */
+  font-family: sans-serif;
+  color: white;
+  margin-top: 50px;
+
+  font-weight: bold;
+}
+
+.grid-wrapper {
+  position: relative;
+  user-select: none;
+}
+
+.grid {
+  display: grid;
+  /* grid-template-columns: repeat(7, 44px); */
+  grid-gap: 0px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  margin-bottom: 100px;
+  
+}
+
+
+.cell {
+  width: 36px;
+  height: 36px;
+  margin: 4px;
+  border-radius: 20px;
+  background: #2b2b2b;
+
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.cell.active {
+  background: #FFAC3A;
+
+}
+
+.path-svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
+
+.connecting-lines{
+  stroke: #FFAC3A;
+  stroke-width: 36px;
+  stroke-linecap:round ;
+
+}
+
+.sumSection{
+  align-self: last baseline;
+  display: flex;
+  gap: 16px;
+  margin-top: 20px;
+  align-items: center;
+  justify-content: center;
+
+}
+
+.mode-button {
+  font-size: 20px;
+  font-weight: 700;
+  padding: 6px 43px;
+  background: transparent;
+  border: 3px solid #ffffffaa;
+  border-radius: 16px;
+  color: white;
+  transition: 0.1s ease;
+  cursor: pointer;
+}
+
+.mode-button:hover {
+  background: #ffffff;
+  color: #111;
+}
+
+/* 🔥 Highlight active mode */
+.active-mode {
+  background: white !important;
+  color: #111 !important;
+  border-color: white;
+  scale: 1.07;
+}
+
+.mode-wrapper {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;       /* 🔥 allows wrapping on small screens */
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.eye-btn {
+  background: none;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+  margin-right: 50px;
+  transition: 0.2s ease;
+}
+
+/* Number Visible → Eye white */
+.eye-btn.on svg {
+  stroke: white;
+  transform: scale(1.00);
+}
+
+/* Number Hidden → Eye grey */
+.eye-btn.off svg {
+  stroke: #777;
+  transform: scale(0.9);
+}
+
+/* Nice tap/hover effect */
+.eye-btn:hover svg {
+  transform: scale(1.00);
+  transition: 0.15s ease;
+}
+
